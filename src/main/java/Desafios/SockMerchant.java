@@ -63,5 +63,6 @@ public class SockMerchant {
         System.out.println("Total de pares (Array): " + sockMerchantArray(socks.size(), intArray)); // 3
     }
 
+//    testando alteração
 
 }
