@@ -1,6 +1,5 @@
 package Desafios;
 
-import java.util.Arrays;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
@@ -18,7 +17,7 @@ public class SockMerchant {
 
 
     //Usando Map e loop simples (Java 17)
-    public static int sockMerchantMap(int n, List<Integer> ar) {
+    public static int sockMerchantMap(List<Integer> ar) {
         Map<Integer, Integer> sockCount = new HashMap<>();
 
         for (Integer color : ar) {
@@ -43,7 +42,7 @@ public class SockMerchant {
     }
 
     //Usando array no parametro
-    public static int sockMerchantArray(int n, int[] arr) {
+    public static int sockMerchantArray(int[] arr) {
         Map<Integer, Integer> countMap = new HashMap<>();
         for (int color : arr)
             countMap.put(color, countMap.getOrDefault(color, 0) + 1);
@@ -58,11 +57,11 @@ public class SockMerchant {
         int[] intArray = socks.stream()
                 .mapToInt(Integer::intValue)
                 .toArray();
-        System.out.println("Total de pares (Map): " + sockMerchantMap(socks.size(), socks)); // 3
+        System.out.println("Total de pares (Map): " + sockMerchantMap(socks)); // 3
         System.out.println("Total de pares (Stream): " + sockMerchantStream(socks)); // 3
-        System.out.println("Total de pares (Array): " + sockMerchantArray(socks.size(), intArray)); // 3
+        System.out.println("Total de pares (Array): " + sockMerchantArray(intArray)); // 3
     }
 
-//    testando alteração
+//    testando alteração 123
 
 }
